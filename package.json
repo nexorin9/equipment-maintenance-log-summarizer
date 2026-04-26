@@ -1,0 +1,31 @@
+{
+  "name": "equipment-maintenance-log-summarizer",
+  "version": "1.0.0",
+  "description": "设备维修日志LLM摘要生成器 - Node.js CLI包装层",
+  "main": "dist/index.js",
+  "bin": {
+    "equipment-maintenance-log-summarizer": "./dist/index.js"
+  },
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "dev": "ts-node src/typescript/index.ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "equipment",
+    "maintenance",
+    "log",
+    "summarizer",
+    "hospital",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
